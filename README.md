@@ -188,7 +188,9 @@ Parallel Career Track
 | 1.1 | JavaRush — основной курс                                                                                 | [JavaRush](https://javarush.com/courses/java)                                                                       |
 | 1.2 | Ablazzing. Java с нуля                                                                                           | [YouTube](https://www.youtube.com/watch?v=FR7vWoCWOMM&list=PLw265NhvhLXHptSyZ93dFd_7AoPnJTF1T)                      |
 | 1.3 | JavaGuru. Java Core с нуля, полный курс | [YouTube](https://www.youtube.com/playlist?list=PLt91xr-Pp57T4tvQ4if78_I83QytkUhmG)                      |
-| 1.4 | Андрей Сумин. Java: полный курс с нуля + подготовка к собеседованию | [Stepik](https://stepik.org/course/118518/promo)                                                                    |
+| 1.4 | Vlad Zuev. Java. Многопоточность | [YouTube](https://www.youtube.com/watch?v=OcgiNb-m8oo&list=PLqnlz-HutZiRA06Y-LdunLtHN7XwBZgNG)                                                                    |
+| 1.5 | Уроки Java. Многопоточность | [YouTube](https://www.youtube.com/watch?v=bjh1HWV9RRk&list=PL786bPIlqEjRFPH8Z9IOwJWseG6Dq_Qxb)                                                                    |
+| 1.6 | Андрей Сумин. Java: полный курс с нуля + подготовка к собеседованию | [Stepik](https://stepik.org/course/118518/promo)                                                                    |
 
 #### Самостоятельно изучаем следующие темы
 
